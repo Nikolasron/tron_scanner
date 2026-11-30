@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-11-30T04:48:42.761924+00:00",
-  "total_active": 10,
+  "generated_at_utc": "2026-11-30T20:35:32.202710+00:00",
+  "total_active": 2,
   "approvals": [
     {
-      "owner": "T9zSZdtF6tt18u6q41bCRAuAUGEZB7Hmox",
+      "owner": "T9zCWeE8jj6nxF86U3HNwrBsvgpsVKiEv2",
       "spender": "TTJxU3P8rHycAyFY4kVtGNfmnMH4ezcuM9",
       "spender_type": "contract",
       "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
@@ -13,94 +13,14 @@
       "unlimited": true
     },
     {
-      "owner": "T9zvbhJikiJJ9xzG7pXNLBqWHjTkEzYUDR",
-      "spender": "TCiqPfgHX569eyRT73ee7DvwcoRBuZNCpf",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "20261230102057",
-      "unlimited": false
-    },
-    {
-      "owner": "TA2KE7X3usLCVSfSRZ9kYBWCy6u88SGN4a",
-      "spender": "TWfq7Er5PiyBie8hm4DARnzCPNV4FhhKqw",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TA5zrRykda48LEUhk461L7KGqwgWVKHXg6",
-      "spender": "TPwezUWpEGmFBENNWJHwXHRG1D2NCEEt5s",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TA5zrRykda48LEUhk461L7KGqwgWVKHXg6",
-      "spender": "TTRr81XJt6zESpJw2zHgJNAsxcsyT5MVYv",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TA7bKBiGLcpjViDTqigxPV2jbAYGEmAvVH",
+      "owner": "TA45v6N6SFtFg4yGzBC1h3wdC1TA5theGx",
       "spender": "TJ4KeiGTvTX4wRUgLARiwr8rGLaurmVkdZ",
       "spender_type": "contract",
       "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
       "token_symbol": "USDT",
       "token_decimals": 6,
-      "allowance_raw": "2180378106",
+      "allowance_raw": "2040790",
       "unlimited": false
-    },
-    {
-      "owner": "TA9LCopaSCXKj3gu4m7mjNK9CjMDP1sfmo",
-      "spender": "TK26GYHcu6tD7Y2MMxjYTqAQ5MMLjjM8NP",
-      "spender_type": "contract",
-      "token_contract": "TF8EjxT89LmcUNKV3fq55oeD5V44V7tjo2",
-      "token_symbol": "FMC",
-      "token_decimals": 8,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457583968913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TA9LCopaSCXKj3gu4m7mjNK9CjMDP1sfmo",
-      "spender": "TNJVzGqKBWkJxJB5XYSqGAwUTV15U24pPq",
-      "spender_type": "contract",
-      "token_contract": "TQYuR8FpmhMJK3ZpfoTgERjaZRywqMnFAH",
-      "token_symbol": "PAYN",
-      "token_decimals": 8,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457583991179754787935",
-      "unlimited": true
-    },
-    {
-      "owner": "TAEZsvRScBdi6vU82866Qj6bJF4PvH9BKC",
-      "spender": "TTRr81XJt6zESpJw2zHgJNAsxcsyT5MVYv",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TAHKdFrN4VXXivE5WaiqzmrAfZw3wFXwAN",
-      "spender": "TTRr81XJt6zESpJw2zHgJNAsxcsyT5MVYv",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
     }
   ]
 }
