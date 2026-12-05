@@ -1,299 +1,179 @@
 {
-  "generated_at_utc": "2026-12-05T02:15:46.790122+00:00",
-  "total_active": 51,
+  "generated_at_utc": "2026-12-05T12:44:55.868841+00:00",
+  "total_active": 25,
   "approvals": [
     {
-      "owner": "TA13N3SjA635x7THn7NeENxrezRCUSdMBg",
-      "spender": "TJ4KeiGTvTX4wRUgLARiwr8rGLaurmVkdZ",
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
+      "spender": "TZFs5ch1R1C4mmjwrrmZqeqbUgGpxY1yWB",
       "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "1001427236",
-      "unlimited": false
-    },
-    {
-      "owner": "TA2B6rCwnmBeYKNHdGRQmkAiEpd3nVYFPV",
-      "spender": "TTRr81XJt6zESpJw2zHgJNAsxcsyT5MVYv",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TA2rkMyf3RtsEzdDfy1EJAJa6foW8BWuj2",
-      "spender": "TJ4KeiGTvTX4wRUgLARiwr8rGLaurmVkdZ",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "7000000",
-      "unlimited": false
-    },
-    {
-      "owner": "TA3FtBnBKuYv9DVWCfyxKwh757me6Wdmab",
-      "spender": "TJ4KeiGTvTX4wRUgLARiwr8rGLaurmVkdZ",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "686118",
-      "unlimited": false
-    },
-    {
-      "owner": "TA3jbhSqBE5xG7kpGtjKn6Ym9bmeNssJUQ",
-      "spender": "TPwezUWpEGmFBENNWJHwXHRG1D2NCEEt5s",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TA4cSEimYNMkwPJXWvcf8ujJg8Mrap4sUF",
-      "spender": "TMmRKgwC1hx4azzkXoPzujgQThzF48Actq",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TA4cSEimYNMkwPJXWvcf8ujJg8Mrap4sUF",
-      "spender": "TKqQ7zuL7yKp1NWuhGpoXTDiE3j2qiAbRE",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TA5oXJj4XQbz1ZZ9y65xEaEx55MYUmNgaE",
-      "spender": "TTJxU3P8rHycAyFY4kVtGNfmnMH4ezcuM9",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TA5oXJj4XQbz1ZZ9y65xEaEx55MYUmNgaE",
-      "spender": "TTJxU3P8rHycAyFY4kVtGNfmnMH4ezcuM9",
-      "spender_type": "contract",
-      "token_contract": "TXDk8mbtRbXeYuMNS83CfKPaYYT8XWv9Hz",
-      "token_symbol": "USDD",
+      "token_contract": "TCkKRE1NPB7jVsauUZuLQjGHY9tSdSfkuu",
+      "token_symbol": "BULLS",
       "token_decimals": 18,
       "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
       "unlimited": true
     },
     {
-      "owner": "TA6zsMLML2ahnkrCDV13dCDigcp9MghgFy",
-      "spender": "TTJxU3P8rHycAyFY4kVtGNfmnMH4ezcuM9",
-      "spender_type": "contract",
-      "token_contract": "TLa2f6VPqDgRE67v1736s7bJ8Ray5wYjU7",
-      "token_symbol": "WIN",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TA84PZtUojZCLW28LXVgzT6xkAenvAbQ1m",
-      "spender": "TTu9T4ff4zvNPz1dfAd36gUeB3xJgYz4G9",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TA9LrgbMMPJCRsBVrdrYSh8tejPtgo7Uez",
-      "spender": "TGnC7LMji8hBpyvZt1TTEJhVpAZ5HFyJ3r",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TA9LrgbMMPJCRsBVrdrYSh8tejPtgo7Uez",
-      "spender": "TEysqUHH6TUYnCvwhMWR3BQL5M6Tw2uYEK",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "20261205074021",
-      "unlimited": false
-    },
-    {
-      "owner": "TA9LrgbMMPJCRsBVrdrYSh8tejPtgo7Uez",
-      "spender": "THqBzr7QknxDQg4H7fnoD5TXybPnB5Gd35",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "20260615183255",
-      "unlimited": false
-    },
-    {
-      "owner": "TAAQX5k9RSUwuLzy27v298Gsp8uZykcyUn",
-      "spender": "TYWc7X6YHpp2YrFXwLRsofdiL78JRvDd6u",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "4003229",
-      "unlimited": false
-    },
-    {
-      "owner": "TADpgyxZ4jNyoZv7oUTWjEP69XLzrr9a78",
-      "spender": "TJ4KeiGTvTX4wRUgLARiwr8rGLaurmVkdZ",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "8626",
-      "unlimited": false
-    },
-    {
-      "owner": "TADpgyxZ4jNyoZv7oUTWjEP69XLzrr9a78",
-      "spender": "TTRr81XJt6zESpJw2zHgJNAsxcsyT5MVYv",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TAFuRVgv2q2cxuoj4LwarT6J9A2c3nGLMy",
-      "spender": "TJ4KeiGTvTX4wRUgLARiwr8rGLaurmVkdZ",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "2337136",
-      "unlimited": false
-    },
-    {
-      "owner": "TAFxx82S9d8tQzsfJsF3TDSWVTiqbGunxg",
-      "spender": "TJ4KeiGTvTX4wRUgLARiwr8rGLaurmVkdZ",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "5715783",
-      "unlimited": false
-    },
-    {
-      "owner": "TAGBRKCWaRhfmHdVgmhNN5eqMj1ujzHdJB",
-      "spender": "TTJxU3P8rHycAyFY4kVtGNfmnMH4ezcuM9",
-      "spender_type": "contract",
-      "token_contract": "TFf1aBoNFqxN32V2NQdvNrXVyYCy9qY8p1",
-      "token_symbol": "PROS",
-      "token_decimals": 18,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640563377560302206913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TAGBRKCWaRhfmHdVgmhNN5eqMj1ujzHdJB",
-      "spender": "TGnC7LMji8hBpyvZt1TTEJhVpAZ5HFyJ3r",
-      "spender_type": "contract",
-      "token_contract": "TFf1aBoNFqxN32V2NQdvNrXVyYCy9qY8p1",
-      "token_symbol": "PROS",
-      "token_decimals": 18,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640563975302247130538136481090",
-      "unlimited": true
-    },
-    {
-      "owner": "TAGBRKCWaRhfmHdVgmhNN5eqMj1ujzHdJB",
-      "spender": "TSpGEmpKcNJ91mhb6w7sHHTxoL1V5FZqEL",
-      "spender_type": "contract",
-      "token_contract": "TFf1aBoNFqxN32V2NQdvNrXVyYCy9qY8p1",
-      "token_symbol": "PROS",
-      "token_decimals": 18,
-      "allowance_raw": "9999999999940329400000000000000000",
-      "unlimited": false
-    },
-    {
-      "owner": "TAGBRKCWaRhfmHdVgmhNN5eqMj1ujzHdJB",
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
       "spender": "THRAE2VhGNAcvPKtT96AqyXtSQwhiU1XL8",
       "spender_type": "contract",
-      "token_contract": "TFf1aBoNFqxN32V2NQdvNrXVyYCy9qY8p1",
-      "token_symbol": "PROS",
+      "token_contract": "TCkKRE1NPB7jVsauUZuLQjGHY9tSdSfkuu",
+      "token_symbol": "BULLS",
       "token_decimals": 18,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640563894869389007913129639935",
+      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
       "unlimited": true
     },
     {
-      "owner": "TAGBRKCWaRhfmHdVgmhNN5eqMj1ujzHdJB",
-      "spender": "TTJxU3P8rHycAyFY4kVtGNfmnMH4ezcuM9",
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
+      "spender": "TZFs5ch1R1C4mmjwrrmZqeqbUgGpxY1yWB",
       "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
+      "token_contract": "TDpB5WT8dYZgGEoXHft7n7hX6jvRx7EK2n",
+      "token_symbol": "$TRXISUN",
+      "token_decimals": 18,
+      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "unlimited": true
+    },
+    {
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
+      "spender": "TTfvyrAz86hbZk5iDpKD78pqLGgi8C7AAw",
+      "spender_type": "contract",
+      "token_contract": "TDpB5WT8dYZgGEoXHft7n7hX6jvRx7EK2n",
+      "token_symbol": "$TRXISUN",
+      "token_decimals": 18,
+      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "unlimited": true
+    },
+    {
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
+      "spender": "THRAE2VhGNAcvPKtT96AqyXtSQwhiU1XL8",
+      "spender_type": "contract",
+      "token_contract": "TDpB5WT8dYZgGEoXHft7n7hX6jvRx7EK2n",
+      "token_symbol": "$TRXISUN",
+      "token_decimals": 18,
+      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "unlimited": true
+    },
+    {
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
+      "spender": "TTfvyrAz86hbZk5iDpKD78pqLGgi8C7AAw",
+      "spender_type": "contract",
+      "token_contract": "TDv66nXS6m3HcRPNS7bZkbyja4ADGq93bk",
+      "token_symbol": "Bian",
+      "token_decimals": 18,
+      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "unlimited": true
+    },
+    {
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
+      "spender": "TZFs5ch1R1C4mmjwrrmZqeqbUgGpxY1yWB",
+      "spender_type": "contract",
+      "token_contract": "TEBdrpWiPVSU3cmR96wCVYgsxb9fwwJSZi",
+      "token_symbol": "HAMMY",
+      "token_decimals": 18,
+      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "unlimited": true
+    },
+    {
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
+      "spender": "TTfvyrAz86hbZk5iDpKD78pqLGgi8C7AAw",
+      "spender_type": "contract",
+      "token_contract": "TEjbWvpoDUWtw3LzPoXQ3XL44w2bfkjk62",
+      "token_symbol": "FEIKUI",
+      "token_decimals": 18,
+      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "unlimited": true
+    },
+    {
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
+      "spender": "TZFs5ch1R1C4mmjwrrmZqeqbUgGpxY1yWB",
+      "spender_type": "contract",
+      "token_contract": "TKCJp1q9325BfQbu2Suh7mshQs8ijuqv3y",
+      "token_symbol": "TBEER",
+      "token_decimals": 18,
+      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "unlimited": true
+    },
+    {
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
+      "spender": "TZFs5ch1R1C4mmjwrrmZqeqbUgGpxY1yWB",
+      "spender_type": "contract",
+      "token_contract": "TNUC9Qb1rRpS5CbWLmNMxXBjyFoydXjWFR",
+      "token_symbol": "WTRX",
       "token_decimals": 6,
       "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
       "unlimited": true
     },
     {
-      "owner": "TAMPnfF7BErjUjq4BHnqXpoL2ULvNW8maQ",
-      "spender": "TTJxU3P8rHycAyFY4kVtGNfmnMH4ezcuM9",
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
+      "spender": "TTfvyrAz86hbZk5iDpKD78pqLGgi8C7AAw",
       "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
+      "token_contract": "TNUC9Qb1rRpS5CbWLmNMxXBjyFoydXjWFR",
+      "token_symbol": "WTRX",
       "token_decimals": 6,
       "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
       "unlimited": true
     },
     {
-      "owner": "TAMPnfF7BErjUjq4BHnqXpoL2ULvNW8maQ",
-      "spender": "TFVisXFaijZfeyeSjCEVkHfex7HGdTxzF9",
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
+      "spender": "TTnSHzUoho1CU6zFYVzVSCKq8EX8ZddkVv",
       "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
+      "token_contract": "TNUC9Qb1rRpS5CbWLmNMxXBjyFoydXjWFR",
+      "token_symbol": "WTRX",
       "token_decimals": 6,
       "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
       "unlimited": true
     },
     {
-      "owner": "TAMPnfF7BErjUjq4BHnqXpoL2ULvNW8maQ",
-      "spender": "TKzxdSv2FZKQrEqkKVgp5DcwEXBEKMg2Ax",
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
+      "spender": "TZFs5ch1R1C4mmjwrrmZqeqbUgGpxY1yWB",
       "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
+      "token_contract": "TPCaz8yNSK4ThiG9D2QrwhxheUFuZthWqQ",
+      "token_symbol": "SunGiraffe",
+      "token_decimals": 18,
       "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
       "unlimited": true
     },
     {
-      "owner": "TANy8U7nTZKeyqcuUisNXSX2riGgjDossJ",
-      "spender": "TTRr81XJt6zESpJw2zHgJNAsxcsyT5MVYv",
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
+      "spender": "TZFs5ch1R1C4mmjwrrmZqeqbUgGpxY1yWB",
       "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
+      "token_contract": "TUFonyWZ4Tza5MzgDj6g2u5rfdGoRVYG7g",
+      "token_symbol": "FOFAR",
+      "token_decimals": 18,
       "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
       "unlimited": true
     },
     {
-      "owner": "TANyzv5vjwc4wQFFpSJE9JZcyJok4C7GQR",
-      "spender": "TJ4KeiGTvTX4wRUgLARiwr8rGLaurmVkdZ",
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
+      "spender": "TZFs5ch1R1C4mmjwrrmZqeqbUgGpxY1yWB",
       "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "84000000",
-      "unlimited": false
+      "token_contract": "TUHdFNAdzG19hTY6PDXmcjuN87LMJCKz6Q",
+      "token_symbol": "GME",
+      "token_decimals": 18,
+      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "unlimited": true
     },
     {
-      "owner": "TAPzPVS1ezoRwsPPqaP7fd7RzNjUDTnhVb",
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
+      "spender": "TZFs5ch1R1C4mmjwrrmZqeqbUgGpxY1yWB",
+      "spender_type": "contract",
+      "token_contract": "TVZtYGPxfuE4b1wpupQpXNHEXfhN2zDLgi",
+      "token_symbol": "BEAR",
+      "token_decimals": 18,
+      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "unlimited": true
+    },
+    {
+      "owner": "T9ydPe8pLVbAZ5eeK81LvP3C6QjdmqnrUJ",
+      "spender": "TZFs5ch1R1C4mmjwrrmZqeqbUgGpxY1yWB",
+      "spender_type": "contract",
+      "token_contract": "TYyc4wKCWFmbZi2wemCmWDpG4nh8LkNAYH",
+      "token_symbol": "CHEESE",
+      "token_decimals": 18,
+      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "unlimited": true
+    },
+    {
+      "owner": "TA1bQJ872BoUXB4hnNeBD1Bsf2bDx1Tapi",
       "spender": "TPwezUWpEGmFBENNWJHwXHRG1D2NCEEt5s",
       "spender_type": "contract",
       "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
@@ -303,18 +183,18 @@
       "unlimited": true
     },
     {
-      "owner": "TAPzPVS1ezoRwsPPqaP7fd7RzNjUDTnhVb",
-      "spender": "TFG4wBaDQ8sHWWP1ACeSGnoNR6RRzevLPt",
+      "owner": "TA1bQJ872BoUXB4hnNeBD1Bsf2bDx1Tapi",
+      "spender": "TJ4KeiGTvTX4wRUgLARiwr8rGLaurmVkdZ",
       "spender_type": "contract",
       "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
       "token_symbol": "USDT",
       "token_decimals": 6,
-      "allowance_raw": "19087900000",
+      "allowance_raw": "1648000000",
       "unlimited": false
     },
     {
-      "owner": "TAPzPVS1ezoRwsPPqaP7fd7RzNjUDTnhVb",
-      "spender": "TTRr81XJt6zESpJw2zHgJNAsxcsyT5MVYv",
+      "owner": "TA1dohVHLpqxRgBHJ8iN68q8Khu32X8JuU",
+      "spender": "TTJxU3P8rHycAyFY4kVtGNfmnMH4ezcuM9",
       "spender_type": "contract",
       "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
       "token_symbol": "USDT",
@@ -323,7 +203,7 @@
       "unlimited": true
     },
     {
-      "owner": "TAS13RjkvGzuqKW8hKHqtQMiNzSQWkJLxc",
+      "owner": "TA2Z3Qei7t61yUs1JWXBpamBbUqk82eQ2M",
       "spender": "TPwezUWpEGmFBENNWJHwXHRG1D2NCEEt5s",
       "spender_type": "contract",
       "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
@@ -333,68 +213,8 @@
       "unlimited": true
     },
     {
-      "owner": "TATnD1LDhwAKoyQBoUvAKDR7vEzBnx6QWH",
-      "spender": "TTJxU3P8rHycAyFY4kVtGNfmnMH4ezcuM9",
-      "spender_type": "contract",
-      "token_contract": "TEfg1LnM3yApCjAgax35wDg6SRpmZFuQS3",
-      "token_symbol": "MWD",
-      "token_decimals": 18,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TATnD1LDhwAKoyQBoUvAKDR7vEzBnx6QWH",
-      "spender": "TCEvT9Usgt7ReouyKKfvjvAnz8pptvGSK3",
-      "spender_type": "contract",
-      "token_contract": "TEfg1LnM3yApCjAgax35wDg6SRpmZFuQS3",
-      "token_symbol": "MWD",
-      "token_decimals": 18,
-      "allowance_raw": "645000000000000000000000",
-      "unlimited": false
-    },
-    {
-      "owner": "TATnD1LDhwAKoyQBoUvAKDR7vEzBnx6QWH",
-      "spender": "TJ4NNy8xZEqsowCBhLvZ45LCqPdGjkET5j",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TAV21wkkd9kcwUqeha7LWAmcfCi9z5L4cM",
+      "owner": "TA2Z3Qei7t61yUs1JWXBpamBbUqk82eQ2M",
       "spender": "TJ4KeiGTvTX4wRUgLARiwr8rGLaurmVkdZ",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "369506821",
-      "unlimited": false
-    },
-    {
-      "owner": "TAV21wkkd9kcwUqeha7LWAmcfCi9z5L4cM",
-      "spender": "TYWc7X6YHpp2YrFXwLRsofdiL78JRvDd6u",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "5000000",
-      "unlimited": false
-    },
-    {
-      "owner": "TAXJQdZGM3oCQRMaWf5Uypod6J18KpsYYY",
-      "spender": "TKwNfJYb2iyouByKpNdxQ6tryXK8KhTPT9",
-      "spender_type": "contract",
-      "token_contract": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
-      "token_symbol": "sTRX",
-      "token_decimals": 18,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564031457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TAYVo5yEZjdiW6QoBwsSypFcRTzt6cmEc2",
-      "spender": "TU3ymitEKCWQFtASkEeHaPb8NfZcJtCHLt",
       "spender_type": "contract",
       "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
       "token_symbol": "USDT",
@@ -403,8 +223,8 @@
       "unlimited": false
     },
     {
-      "owner": "TAZJKLoR2UgwNyhJR72XVjNoxsnsCrSNem",
-      "spender": "TTJxU3P8rHycAyFY4kVtGNfmnMH4ezcuM9",
+      "owner": "TA2Z3Qei7t61yUs1JWXBpamBbUqk82eQ2M",
+      "spender": "TTRr81XJt6zESpJw2zHgJNAsxcsyT5MVYv",
       "spender_type": "contract",
       "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
       "token_symbol": "USDT",
@@ -413,104 +233,24 @@
       "unlimited": true
     },
     {
-      "owner": "TAaQTXTpbukk9Tmgpwf6ZKAyZx4Fd62dbZ",
-      "spender": "TTJxU3P8rHycAyFY4kVtGNfmnMH4ezcuM9",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TAaQTXTpbukk9Tmgpwf6ZKAyZx4Fd62dbZ",
-      "spender": "TGnC7LMji8hBpyvZt1TTEJhVpAZ5HFyJ3r",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TAaQTXTpbukk9Tmgpwf6ZKAyZx4Fd62dbZ",
-      "spender": "TCFNp179Lg46D16zKoumd4Poa2WFFdtqYj",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TAaQTXTpbukk9Tmgpwf6ZKAyZx4Fd62dbZ",
-      "spender": "TJ4NNy8xZEqsowCBhLvZ45LCqPdGjkET5j",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
-      "unlimited": true
-    },
-    {
-      "owner": "TAbE9uy7SVoNzrypttPjbTwBMNQ37DGL7p",
+      "owner": "TA37QhRuw7PYCXE2e63UgWnvD2i1V4724m",
       "spender": "TJ4KeiGTvTX4wRUgLARiwr8rGLaurmVkdZ",
       "spender_type": "contract",
       "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
       "token_symbol": "USDT",
       "token_decimals": 6,
-      "allowance_raw": "1851260",
+      "allowance_raw": "1160000000",
       "unlimited": false
     },
     {
-      "owner": "TAdYGET6wUQ1hk7q2RDZzEN1vpodqDc28u",
-      "spender": "TJ4KeiGTvTX4wRUgLARiwr8rGLaurmVkdZ",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "1394964903",
-      "unlimited": false
-    },
-    {
-      "owner": "TEPKMzhsuhU83WUoMPYpDXszUP3wFoCbw8",
-      "spender": "TJ4KeiGTvTX4wRUgLARiwr8rGLaurmVkdZ",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "50079724",
-      "unlimited": false
-    },
-    {
-      "owner": "TEQstdvWZyVWdqa3Q2r6orhuy6wbKzpwMB",
-      "spender": "TYWc7X6YHpp2YrFXwLRsofdiL78JRvDd6u",
-      "spender_type": "contract",
-      "token_contract": "TAFjULxiVgT4qWk6UZwjqwZXTSaGaqnVp4",
-      "token_symbol": "BTT",
-      "token_decimals": 18,
-      "allowance_raw": "283655810000000000000000000",
-      "unlimited": false
-    },
-    {
-      "owner": "TETwxSfHNKztGiwtry2Q3ixPSB9YbSdqs7",
-      "spender": "TPwezUWpEGmFBENNWJHwXHRG1D2NCEEt5s",
+      "owner": "TA4okrNEEYqQnoVsM3Jv2ZqzVshJfvZWdN",
+      "spender": "TTRr81XJt6zESpJw2zHgJNAsxcsyT5MVYv",
       "spender_type": "contract",
       "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
       "token_symbol": "USDT",
       "token_decimals": 6,
       "allowance_raw": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
       "unlimited": true
-    },
-    {
-      "owner": "TETwxSfHNKztGiwtry2Q3ixPSB9YbSdqs7",
-      "spender": "TJ4KeiGTvTX4wRUgLARiwr8rGLaurmVkdZ",
-      "spender_type": "contract",
-      "token_contract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-      "token_symbol": "USDT",
-      "token_decimals": 6,
-      "allowance_raw": "20015605",
-      "unlimited": false
     }
   ]
 }
